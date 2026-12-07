@@ -1,0 +1,22 @@
+{
+  "values": [
+    ["Profile", "Criterion", "Value", "How to apply"],
+    ["Internship", "Earliest start", "01.07.2027", "Keep earlier openings if negotiating a later start date is plausible."],
+    ["Internship", "Target duration, months", "10", "Keep shorter options if extension can be discussed."],
+    ["Internship", "Region", "Geneva, Gland, Lausanne, Neuchatel", "For other Swiss cities, review commute and onsite schedule."],
+    ["Internship", "Analytics roles", "Business Analyst, Data Analyst, Product / Customer Analyst, BI, Pricing, Forecasting, Quantitative Analyst", "Match core responsibilities against forecasting, pricing, segmentation, and statistics."],
+    ["Internship", "Data and ML roles", "Data Scientist, Applied ML / AI Engineer, Research Engineer, NLP / Search, Computer Vision, MLOps, Data / Analytics Engineer", "Include applied ML, search and ranking, data pipelines, and model deployment."],
+    ["Internship", "Employer priority", "GEM members", "Use public employer career boards. Priority boosts comparable roles."],
+    ["Internship", "Start flexibility", "Flexible / Unknown / Restricted", "Capture negotiable start dates, fixed intakes, and explicit date constraints."],
+    ["Internship", "Duration flexibility", "Flexible / Unknown / Restricted", "Look for duration ranges, extension options, and explicit fixed-length limits."],
+    ["Internship", "Role format", "Review format for relevant roles", "When core tasks fit, clarify whether an internship format is supported."],
+    ["Part-time", "Target start month", "02.2027", "Check local student work-hour regulations before confirming start date."],
+    ["Part-time", "Target end month", "07.2027", "Target window prior to internship start."],
+    ["Part-time", "Max hours per week", "15", "Workloads above the limit can be negotiated. Full-time roles rank lower while flexibility is unknown."],
+    ["Part-time", "Relevant tasks", "Analytics, statistics, data processing, ML, BI and other subject-related tasks", "Shortlist roles with relevant core duties. Prefer research over teaching when comparable."],
+    ["Part-time", "Geography", "Geneva, Gland, Lausanne, Neuchatel", "For other Swiss cities, review commute and onsite schedule."],
+    ["Part-time", "Early start option", "Subject-related work at UniGE", "Example university-internal priority flag."],
+    ["Internship", "Required experience cutoff, years", "5", "Applied to explicitly required minimum experience."],
+    ["Part-time", "Required experience cutoff, years", "5", "Applied to explicitly required minimum experience."]
+  ]
+}

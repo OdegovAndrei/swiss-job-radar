@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "note": "Example anonymized candidate profile (zero PII). Copy to cv_profile.json and customize locally.",
+  "education": [
+    "MSc in Data Science / Business Analytics (Swiss University), expected graduation 2028",
+    "BSc in Applied Mathematics & Computer Science"
+  ],
+  "experience_years_total": 2.0,
+  "experience_summary": [
+    "Data Scientist (part-time): predictive pricing, segmentation, MLflow versioning, CI/CD, REST API deployment.",
+    "Student Research Assistant: hybrid retrieval (BM25 + bi-encoders + LLM reranking), cross-lingual NLP evaluation."
+  ],
+  "skills": {
+    "programming": ["Python", "SQL", "R", "C++"],
+    "methods": ["Statistical modeling", "Forecasting", "NLP / Information Retrieval", "LLM Evaluation", "MLOps"],
+    "tools": ["PyTorch", "Hugging Face", "scikit-learn", "pandas", "Docker", "MLflow", "FastAPI", "Git"]
+  },
+  "languages": {
+    "english": "C1 (working language)",
+    "french": "B1 (intermediate)"
+  }
+}

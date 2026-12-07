@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+data/
+outputs/
+private/
+applications/
+profiles.json
+cv_profile.json
+*.sqlite
+*.sqlite-journal
+*.archive.zip

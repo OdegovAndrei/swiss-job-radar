@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "boards": [
+    {
+      "key": "swissquote",
+      "name": "Swissquote",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": true,
+      "params": {
+        "company": "Swissquote",
+        "employer": "Swissquote",
+        "country": ""
+      }
+    },
+    {
+      "key": "unige",
+      "name": "UniGE",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.unige.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "epfl",
+      "name": "EPFL",
+      "adapter": "custom",
+      "provider": "successfactors",
+      "host": "careers.epfl.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "sdsc",
+      "name": "Swiss Data Science Center",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "datascience.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "csem",
+      "name": "CSEM",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "www.csem.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "vaudoise",
+      "name": "Vaudoise Assurances",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "www.vaudoise.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "unine",
+      "name": "Université de Neuchâtel",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "recruitingapp-3040.umantis.com",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "sib",
+      "name": "SIB Swiss Institute of Bioinformatics",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "apply.refline.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "givaudan",
+      "name": "Givaudan",
+      "adapter": "phenom",
+      "provider": "phenom",
+      "host": "careers.givaudan.com",
+      "gem": true,
+      "params": {
+        "employer": "Givaudan",
+        "base": "https://careers.givaudan.com/global/en/search-results",
+        "landing": false
+      }
+    },
+    {
+      "key": "bcge",
+      "name": "BCGE",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.bcge.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "sicpa",
+      "name": "SICPA",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "jobs.sicpa.com",
+      "gem": true,
+      "params": {
+        "employer": "SICPA",
+        "url": "https://jobs.sicpa.com/go/Offres/4237701/?locale=fr_FR"
+      }
+    },
+    {
+      "key": "biopole",
+      "name": "Biopôle",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "www.biopole.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "totalenergies",
+      "name": "TotalEnergies",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.totalenergies.com",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "ldc",
+      "name": "Louis Dreyfus Company",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": true,
+      "params": {
+        "company": "LouisDreyfusCompany",
+        "employer": "Louis Dreyfus Company",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "talendo",
+      "name": "talendo",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "talendo.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "sgs",
+      "name": "SGS",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": true,
+      "params": {
+        "company": "SGS",
+        "employer": "SGS",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "pg",
+      "name": "Procter & Gamble",
+      "adapter": "phenom",
+      "provider": "phenom",
+      "host": "www.pgcareers.com",
+      "gem": true,
+      "params": {
+        "employer": "Procter & Gamble",
+        "base": "https://www.pgcareers.com/global/en/locations/switzerland",
+        "landing": true
+      }
+    },
+    {
+      "key": "st",
+      "name": "STMicroelectronics",
+      "adapter": "custom",
+      "provider": "eightfold",
+      "host": "stmicroelectronics.eightfold.ai",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "cargill",
+      "name": "Cargill",
+      "adapter": "radancy",
+      "provider": "radancy",
+      "host": "careers.cargill.com",
+      "gem": true,
+      "params": {
+        "employer": "Cargill",
+        "listing": "https://careers.cargill.com/en/location/switzerland-jobs/23251/2658434/2/1",
+        "page_in_path": false
+      }
+    },
+    {
+      "key": "loreal",
+      "name": "L’Oréal",
+      "adapter": "radancy",
+      "provider": "radancy",
+      "host": "careers.loreal.com",
+      "gem": true,
+      "params": {
+        "employer": "L’Oréal",
+        "listing": "https://careers.loreal.com/en/location/switzerland-jobs/3456/2658434/2",
+        "page_in_path": false
+      }
+    },
+    {
+      "key": "bd",
+      "name": "BD Switzerland",
+      "adapter": "radancy",
+      "provider": "radancy",
+      "host": "jobs.bd.com",
+      "gem": true,
+      "params": {
+        "employer": "BD",
+        "listing": "https://jobs.bd.com/en/location/suiza-jobs/159/2658434/2",
+        "page_in_path": false
+      }
+    },
+    {
+      "key": "jti",
+      "name": "JTI",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "jobs.jti.com",
+      "gem": true,
+      "params": {
+        "employer": "JTI",
+        "url": "https://jobs.jti.com/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "bunge",
+      "name": "Bunge",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "jobs.bunge.com",
+      "gem": true,
+      "params": {
+        "employer": "Bunge",
+        "url": "https://jobs.bunge.com/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "nestle",
+      "name": "Nestlé",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "jobdetails.nestle.com",
+      "gem": false,
+      "params": {
+        "employer": "Nestlé",
+        "url": "https://jobdetails.nestle.com/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "cern",
+      "name": "CERN",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "CERN",
+        "employer": "CERN",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "icrc",
+      "name": "ICRC",
+      "adapter": "custom",
+      "provider": "successfactors",
+      "host": "careers.icrc.org",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "labcorp",
+      "name": "Labcorp",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "careers.labcorp.com",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "hug",
+      "name": "HUG",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "HUG",
+        "employer": "Hôpitaux universitaires de Genève",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "mirabaud",
+      "name": "Mirabaud",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "MirabaudCieSA",
+        "employer": "Mirabaud",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "swissmedical",
+      "name": "Swiss Medical Network",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "SwissMedicalNetwork1",
+        "employer": "Swiss Medical Network",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "chuv",
+      "name": "CHUV",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "recrutement.chuv.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "takeda",
+      "name": "Takeda",
+      "adapter": "radancy",
+      "provider": "radancy",
+      "host": "jobs.takeda.com",
+      "gem": false,
+      "params": {
+        "employer": "Takeda",
+        "listing": "https://jobs.takeda.com/location/switzerland-jobs/1113/2658434/2/open",
+        "page_in_path": true
+      }
+    },
+    {
+      "key": "vitol",
+      "name": "Vitol",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "Vitol",
+        "employer": "Vitol",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "talan",
+      "name": "Talan",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "Talan",
+        "employer": "Talan",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "nexthink",
+      "name": "Nexthink",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "Nexthink",
+        "employer": "Nexthink",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "sopra",
+      "name": "Sopra Steria",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": false,
+      "params": {
+        "company": "SopraSteria1",
+        "employer": "Sopra Steria",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "ey",
+      "name": "EY",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "careers.ey.com",
+      "gem": false,
+      "params": {
+        "employer": "EY",
+        "url": "https://careers.ey.com/ey/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "trafigura",
+      "name": "Trafigura",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "trafigura.wd3.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Trafigura",
+        "host": "trafigura.wd3.myworkdayjobs.com",
+        "site": "TrafiguraCareerSite",
+        "facet_mode": "country"
+      }
+    },
+    {
+      "key": "lombardodier",
+      "name": "Lombard Odier",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "lombardodier.wd3.myworkdayjobs.com",
+      "gem": false,
+      "params": {
+        "employer": "Lombard Odier",
+        "host": "lombardodier.wd3.myworkdayjobs.com",
+        "site": "Lombard_Odier_Careers",
+        "facet_mode": "locations"
+      }
+    },
+    {
+      "key": "temenos",
+      "name": "Temenos",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "temenos.wd103.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Temenos",
+        "host": "temenos.wd103.myworkdayjobs.com",
+        "site": "Temenoscareers",
+        "facet_mode": "locations"
+      }
+    },
+    {
+      "key": "lseg",
+      "name": "LSEG",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "lseg.wd3.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "LSEG",
+        "host": "lseg.wd3.myworkdayjobs.com",
+        "site": "Careers",
+        "facet_mode": "country"
+      }
+    },
+    {
+      "key": "richemont",
+      "name": "Richemont",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "richemont.wd3.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Richemont",
+        "host": "richemont.wd3.myworkdayjobs.com",
+        "site": "richemont",
+        "facet_mode": "country"
+      }
+    },
+    {
+      "key": "caterpillar",
+      "name": "Caterpillar",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "cat.wd5.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Caterpillar",
+        "host": "cat.wd5.myworkdayjobs.com",
+        "site": "CaterpillarCareers",
+        "facet_mode": "country"
+      }
+    },
+    {
+      "key": "dsmfirmenich",
+      "name": "dsm-firmenich",
+      "adapter": "eightfold_pcsx",
+      "provider": "eightfold",
+      "host": "jobs.dsm-firmenich.com",
+      "gem": true,
+      "params": {
+        "employer": "dsm-firmenich",
+        "host": "jobs.dsm-firmenich.com",
+        "domain": "dsm-firmenich.com"
+      }
+    },
+    {
+      "key": "bms",
+      "name": "Bristol Myers Squibb",
+      "adapter": "eightfold_pcsx",
+      "provider": "eightfold",
+      "host": "jobs.bms.com",
+      "gem": false,
+      "params": {
+        "employer": "Bristol Myers Squibb",
+        "host": "jobs.bms.com",
+        "domain": "bms.com"
+      }
+    },
+    {
+      "key": "bnpparibas",
+      "name": "BNP Paribas Suisse",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "group.bnpparibas",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "jobroom",
+      "name": "Job-Room (SECO)",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "www.job-room.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "epflip",
+      "name": "EPFL Innovation Park",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.epfl-innovationpark.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "jseek",
+      "name": "jseek.co Romandie",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jseek.co",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "myscience",
+      "name": "myScience.ch",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "www.myscience.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "swissaijob",
+      "name": "SwissAIJob",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "swissaijob.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "pictet",
+      "name": "Pictet",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "career012.successfactors.eu",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "ubs",
+      "name": "UBS",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.ubs.com",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "bcv",
+      "name": "BCV",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.bcv.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "elca",
+      "name": "ELCA",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "iaaras.fa.ocs.oraclecloud.com",
+      "gem": false,
+      "params": {
+        "employer": "ELCA",
+        "host": "iaaras.fa.ocs.oraclecloud.com",
+        "site": "CX_1"
+      }
+    },
+    {
+      "key": "capco",
+      "name": "Capco",
+      "adapter": "greenhouse",
+      "provider": "greenhouse",
+      "host": "boards-api.greenhouse.io",
+      "gem": false,
+      "params": {
+        "employer": "Capco",
+        "slug": "capco",
+        "board_host": "job-boards.greenhouse.io"
+      }
+    },
+    {
+      "key": "swissre",
+      "name": "Swiss Re",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "careers.swissre.com",
+      "gem": false,
+      "params": {
+        "employer": "Swiss Re",
+        "url": "https://careers.swissre.com/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "sanofi",
+      "name": "Sanofi",
+      "adapter": "radancy",
+      "provider": "radancy",
+      "host": "jobs.sanofi.com",
+      "gem": true,
+      "params": {
+        "employer": "Sanofi",
+        "listing": "https://jobs.sanofi.com/en/location/switzerland-jobs/2649/2658434/2",
+        "page_in_path": false
+      }
+    },
+    {
+      "key": "expedia",
+      "name": "Expedia Group",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "careers.expediagroup.com",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "sita",
+      "name": "SITA",
+      "adapter": "jibe",
+      "provider": "jibe",
+      "host": "careers.sita.aero",
+      "gem": true,
+      "params": {
+        "employer": "SITA",
+        "host": "careers.sita.aero"
+      }
+    },
+    {
+      "key": "msci",
+      "name": "MSCI",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "careers.msci.com",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "merck",
+      "name": "Merck",
+      "adapter": "phenom_widget",
+      "provider": "phenom",
+      "host": "careers.emdgroup.com",
+      "gem": true,
+      "params": {
+        "employer": "Merck",
+        "host": "careers.emdgroup.com",
+        "lang": "en_us",
+        "country": "us",
+        "path_prefix": "/us/en"
+      }
+    },
+    {
+      "key": "msc",
+      "name": "MSC",
+      "adapter": "csod",
+      "provider": "csod",
+      "host": "uk.api.csod.com",
+      "gem": true,
+      "params": {
+        "employer": "MSC",
+        "host": "msc.csod.com",
+        "api_host": "uk.api.csod.com",
+        "site_id": 4,
+        "corp": "msc"
+      }
+    },
+    {
+      "key": "msccruises",
+      "name": "MSC Cruises",
+      "adapter": "phenom_widget",
+      "provider": "phenom",
+      "host": "careers.msccruises.com",
+      "gem": true,
+      "params": {
+        "employer": "MSC Cruises",
+        "host": "careers.msccruises.com",
+        "lang": "en_gb",
+        "country": "gb",
+        "path_prefix": "/gb/en"
+      }
+    },
+    {
+      "key": "ferring",
+      "name": "Ferring Pharmaceuticals",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "ferring.wd3.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Ferring Pharmaceuticals",
+        "host": "ferring.wd3.myworkdayjobs.com",
+        "site": "Ferring",
+        "facet_mode": "locations"
+      }
+    },
+    {
+      "key": "gunvor",
+      "name": "Gunvor",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "gunvor.wd3.myworkdayjobs.com",
+      "gem": true,
+      "params": {
+        "employer": "Gunvor",
+        "host": "gunvor.wd3.myworkdayjobs.com",
+        "site": "Gunvor_Careers",
+        "facet_mode": "locations"
+      }
+    },
+    {
+      "key": "pepsico",
+      "name": "PepsiCo",
+      "adapter": "jibe",
+      "provider": "jibe",
+      "host": "www.pepsicojobs.com",
+      "gem": true,
+      "params": {
+        "employer": "PepsiCo",
+        "host": "www.pepsicojobs.com",
+        "path_prefix": "/main"
+      }
+    },
+    {
+      "key": "nielseniq",
+      "name": "NielsenIQ",
+      "adapter": "smartrecruiters",
+      "provider": "smartrecruiters",
+      "host": "api.smartrecruiters.com",
+      "gem": true,
+      "params": {
+        "company": "NielsenIQ",
+        "employer": "NielsenIQ",
+        "country": "ch"
+      }
+    },
+    {
+      "key": "jpmorgan",
+      "name": "J.P. Morgan",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "jpmc.fa.oraclecloud.com",
+      "gem": true,
+      "params": {
+        "employer": "J.P. Morgan",
+        "host": "jpmc.fa.oraclecloud.com",
+        "site": "CX_1001",
+        "location_filter": "Switzerland",
+        "size": 25
+      }
+    },
+    {
+      "key": "oracle",
+      "name": "Oracle",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "eeho.fa.us2.oraclecloud.com",
+      "gem": true,
+      "params": {
+        "employer": "Oracle",
+        "host": "eeho.fa.us2.oraclecloud.com",
+        "site": "CX_1",
+        "location_filter": "Switzerland",
+        "size": 25
+      }
+    },
+    {
+      "key": "chubb",
+      "name": "Chubb",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
+      "gem": true,
+      "params": {
+        "employer": "Chubb",
+        "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
+        "site": "CX_1",
+        "location_filter": "Switzerland",
+        "size": 25
+      }
+    },
+    {
+      "key": "ea",
+      "name": "Electronic Arts",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "jobs.ea.com",
+      "gem": true,
+      "params": {}
+    },
+    {
+      "key": "rolex",
+      "name": "Rolex",
+      "adapter": "successfactors",
+      "provider": "successfactors",
+      "host": "www.carrieres-rolex.com",
+      "gem": false,
+      "params": {
+        "employer": "Rolex",
+        "url": "https://www.carrieres-rolex.com/Rolex/search/?q=&locationsearch=Switzerland"
+      }
+    },
+    {
+      "key": "pmi",
+      "name": "Philip Morris International",
+      "adapter": "phenom_widget",
+      "provider": "phenom",
+      "host": "join.pmicareers.com",
+      "gem": false,
+      "params": {
+        "employer": "Philip Morris International",
+        "host": "join.pmicareers.com",
+        "lang": "en_gb",
+        "country": "gb",
+        "path_prefix": "/gb/en"
+      }
+    },
+    {
+      "key": "proton",
+      "name": "Proton",
+      "adapter": "greenhouse",
+      "provider": "greenhouse",
+      "host": "boards-api.greenhouse.io",
+      "gem": false,
+      "params": {
+        "employer": "Proton",
+        "slug": "proton",
+        "board_host": "job-boards.eu.greenhouse.io"
+      }
+    },
+    {
+      "key": "unit8",
+      "name": "Unit8",
+      "adapter": "workable",
+      "provider": "workable",
+      "host": "apply.workable.com",
+      "gem": false,
+      "params": {
+        "employer": "Unit8",
+        "slug": "unit8"
+      }
+    },
+    {
+      "key": "visium",
+      "name": "Visium",
+      "adapter": "workable",
+      "provider": "workable",
+      "host": "apply.workable.com",
+      "gem": false,
+      "params": {
+        "employer": "Visium",
+        "slug": "visium"
+      }
+    },
+    {
+      "key": "deloitte",
+      "name": "Deloitte",
+      "adapter": "custom",
+      "provider": "custom",
+      "host": "apply.deloitte.ch",
+      "gem": false,
+      "params": {}
+    },
+    {
+      "key": "ubp",
+      "name": "UBP",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "iaadtu.fa.ocs.oraclecloud.eu",
+      "gem": false,
+      "params": {
+        "employer": "UBP",
+        "host": "iaadtu.fa.ocs.oraclecloud.eu",
+        "site": "CX_1",
+        "size": 25
+      }
+    },
+    {
+      "key": "etatvaud",
+      "name": "Canton of Vaud",
+      "adapter": "oracle_hcm",
+      "provider": "oracle_hcm",
+      "host": "fa-ewrg-saasfaeuraprod1.fa.ocs.oraclecloud.com",
+      "gem": false,
+      "params": {
+        "employer": "Canton of Vaud",
+        "host": "fa-ewrg-saasfaeuraprod1.fa.ocs.oraclecloud.com",
+        "site": "CX_1",
+        "lang": "fr",
+        "size": 25
+      }
+    },
+    {
+      "key": "swisscom",
+      "name": "Swisscom",
+      "adapter": "workday",
+      "provider": "workday",
+      "host": "swisscom.wd103.myworkdayjobs.com",
+      "gem": false,
+      "params": {
+        "employer": "Swisscom",
+        "host": "swisscom.wd103.myworkdayjobs.com",
+        "site": "SwisscomExternalCareers",
+        "facet_mode": "locations"
+      }
+    }
+  ]
+}

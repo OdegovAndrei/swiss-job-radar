@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run stdlib unit test suite
+        run: python3 -m unittest discover -p "test_*.py" -v
+      - name: Run offline gold evaluation benchmark
+        run: python3 -m evals.run_eval
